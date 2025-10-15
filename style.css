@@ -1,0 +1,167 @@
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #f1f9ff;
+    color: #333;
+}
+
+/* Topbar and Menu */
+.topbar {
+    background-color: #0094c6;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.logo {
+    margin: 0;
+    font-size: 28px;
+}
+
+.menu {
+    margin-top: 10px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #ffeb3b;
+}
+
+/* Banner Section */
+.main-banner {
+    background-image: 
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 100px 15px;
+}
+
+.main-banner h2 {
+    font-size: 38px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.main-banner p {
+    background-color: rgba(0, 0, 0, 0.4);
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* Cards Section */
+.main-box {
+    padding: 40px 15px;
+    text-align: center;
+}
+
+.pic-area {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.pic-card {
+    background-color: white;
+    border-radius: 8px;
+    width: 240px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+.pic-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.pic-card p {
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* Info and Form Sections */
+.info-box, .form-box, .login-box {
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea, button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #0094c6;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #007aa0;
+}
+
+/* Footer */
+.bottom-bar {
+    text-align: center;
+    background-color: #0094c6;
+    color: white;
+    padding: 10px 0;
+    margin-top: 40px;
+}
+/* Background Video Section */
+.video-banner {
+    position: relative;
+    height: 100vh; 
+    overflow: hidden;
+}
+
+#bgVideo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.banner-text {
+    position: relative;
+    text-align: center;
+    color: white;
+    top: 40%;
+}
+
+.banner-text h2 {
+    font-size: 40px;
+    text-shadow: 2px 2px 6px black;
+}
+
+.banner-text p {
+    font-size: 18px;
+    background-color: rgba(0,0,0,0.4);
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
